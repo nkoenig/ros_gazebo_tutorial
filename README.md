@@ -7,7 +7,6 @@ This repository provides a hands-on tutorial for robotic simulation, based on th
 * **World Creation**: A simple cave world based on the DARPA SubT Challenge, defined in SDF.
 * **Robot Modeling**: A basic differential drive robot, also in SDF, complete with a chassis, wheels, joints, and a simulated LiDAR sensor.
 * **ROS 2 Control**: Integration of the robot with `ros2_control` for  hardware deployment.
-* **Containerized Environment**: A `Dockerfile` is provided to run the simulation in a reproducible environment.
 
 ## Prerequisites
 
