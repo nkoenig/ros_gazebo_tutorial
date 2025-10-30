@@ -1,0 +1,31 @@
+# This file configures the ROS controllers for the robot.
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    # Define the controllers that the controller_manager knows about
+    # The launch file will "spawn" (activate) these.
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_base_controller:
+      type: diff_drive_controller/DiffDriveController
+
+# Parameters for the Differential Drive Controller
+diff_drive_base_controller:
+  ros__parameters:
+    left_wheel_names: ["left_wheel_joint"]
+    right_wheel_names: ["right_wheel_joint"]
+
+    # Physical parameters of the robot
+    # Note: These values should match your SDF's geometry for accurate odometry.
+    wheel_separation: 1.2
+    wheel_radius: 0.4
+
+    # Odometry parameters
+    odom_frame_id: odom
+    base_frame_id: chassis
+    enable_odom_tf: true
+    
+    # Timeout for velocity commands
+    cmd_vel_timeout: 0.5
